@@ -1,164 +1,34 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Rana Weld House provides professional welding, fabrication, repair, and metalwork services." />
-    <title>Rana Weld House | Welding & Fabrication</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="nav-wrap">
-      <nav class="nav container" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="Rana Weld House home">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><path d="M13 37V11h9v26M26 37V11h9v26M13 19h22M13 29h22" /></svg>
-          </span>
-          <span><strong>RANA</strong><small>WELD HOUSE</small></span>
-        </a>
-        <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-        <div class="nav-links">
-          <a href="#services">Services</a>
-          <a href="#about">About</a>
-          <a href="#contact" class="nav-cta">Get a Quote</a>
-        </div>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero">
-        <div class="hero-grid"></div>
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <p class="eyebrow">Built strong. Finished right.</p>
-            <h1>Welding &<br /><span>Fabrication</span></h1>
-            <p class="hero-text">Dependable metalwork, custom fabrication, and repair solutions built to perform.</p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#contact">Request a Quote <span aria-hidden="true">→</span></a>
-              <a class="button button-ghost" href="#services">Our Services</a>
-            </div>
-          </div>
-          <div class="hero-visual" aria-hidden="true">
-            <div class="metal-frame">
-              <div class="beam beam-a"></div>
-              <div class="beam beam-b"></div>
-              <div class="beam beam-c"></div>
-              <div class="spark spark-a"></div>
-              <div class="spark spark-b"></div>
-              <div class="spark spark-c"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="trust-strip" aria-label="Business strengths">
-        <div class="container trust-grid">
-          <div><strong>01</strong><span>Quality Fabrication</span></div>
-          <div><strong>02</strong><span>Reliable Repairs</span></div>
-          <div><strong>03</strong><span>Custom Solutions</span></div>
-        </div>
-      </section>
-
-      <section class="services section" id="services">
-        <div class="container">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow dark">What we do</p>
-              <h2>Fabrication Built<br />For the <span>Real World</span></h2>
-            </div>
-            <p>Practical metalwork tailored to your site, your specifications, and your budget.</p>
-          </div>
-          <div class="service-grid">
-            <article class="service-card">
-              <span class="service-number">01</span>
-              <div class="service-icon" aria-hidden="true">⌁</div>
-              <h3>Custom Fabrication</h3>
-              <p>Purpose-built gates, frames, brackets, railings, and structural metal components.</p>
-            </article>
-            <article class="service-card featured">
-              <span class="service-number">02</span>
-              <div class="service-icon" aria-hidden="true">⛭</div>
-              <h3>Welding & Repair</h3>
-              <p>Reliable repairs for damaged metalwork, equipment, fixtures, and structural parts.</p>
-            </article>
-            <article class="service-card">
-              <span class="service-number">03</span>
-              <div class="service-icon" aria-hidden="true">▦</div>
-              <h3>On-Site Work</h3>
-              <p>Mobile metalwork and installation support where and when your project needs it.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="about section" id="about">
-        <div class="container about-grid">
-          <div class="about-visual" aria-label="Metal workshop illustration">
-            <div class="workbench">
-              <div class="workbench-table"></div>
-              <div class="workbench-leg leg-one"></div>
-              <div class="workbench-leg leg-two"></div>
-              <div class="workpiece"></div>
-              <div class="hot-spark"></div>
-            </div>
-            <div class="experience-badge"><strong>STRONG</strong><span>WORK. EVERY TIME.</span></div>
-          </div>
-          <div class="about-copy">
-            <p class="eyebrow dark">About Rana Weld House</p>
-            <h2>Hands-On Skill.<br /><span>Solid Results.</span></h2>
-            <p>We focus on clean workmanship and practical solutions. From a one-off repair to a custom fabrication project, every piece receives careful attention from preparation to finish.</p>
-            <ul class="check-list">
-              <li>Built to meet the job requirements</li>
-              <li>Clear communication from start to finish</li>
-              <li>Quality materials and careful finishing</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contact">
-        <div class="container contact-grid">
-          <div>
-            <p class="eyebrow">Start a project</p>
-            <h2>Need It Built<br />or <span>Repaired?</span></h2>
-          </div>
-          <form class="quote-form" id="quote-form">
-            <label>
-              <span>Your name</span>
-              <input type="text" name="name" required />
-            </label>
-            <label>
-              <span>Phone or email</span>
-              <input type="text" name="contact" required />
-            </label>
-            <label class="full">
-              <span>Tell us about the job</span>
-              <textarea name="details" rows="3" required></textarea>
-            </label>
-            <button class="button button-primary full" type="submit">Send Request <span aria-hidden="true">→</span></button>
-            <p class="form-status full" role="status"></p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="container footer-inner">
-        <a class="brand footer-brand" href="#top">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48"><path d="M13 37V11h9v26M26 37V11h9v26M13 19h22M13 29h22" /></svg>
-          </span>
-          <span><strong>RANA</strong><small>WELD HOUSE</small></span>
-        </a>
-        <p>Welding · Fabrication · Repair</p>
-        <p>© <span id="year"></span> Rana Weld House</p>
-      </div>
-    </footer>
-    <script src="script.js"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RANA WELD HOUSE — welding, cutting, filler metals, gas equipment, torches, automation and industrial safety products in Jeddah, Saudi Arabia.">
+<title>RANA WELD HOUSE | Welding & Industrial Supplies</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="mark">RW</span><span>RANA <b>WELD HOUSE</b><small>WELDING & INDUSTRIAL SUPPLIES</small></span></a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#catalogue">Catalogue</a><a href="#brands">Brands</a><a href="#about">About</a><a href="#contact">Contact</a><a class="navcta" href="#contact">Request a Quote</a></nav>
+</header>
+<section class="hero">
+ <div class="hero-inner"><p class="eyebrow">WELDING • CUTTING • FABRICATION</p><h1>Reliable solutions for<br><em>every weld.</em></h1>
+ <p>Explore welding equipment, cutting systems, filler metals, torches, gas equipment, automation and safety supplies.</p>
+ <a class="button" href="#catalogue">Explore Catalogue</a></div>
+</section>
+<main>
+<section class="intro" id="catalogue"><p class="eyebrow">PRODUCT RANGE</p><h2>Industrial Product Catalogue</h2><p>Browse by product family or search for a product. Product availability, exact model configuration and specifications are confirmed when you request a quotation.</p>
+<div class="filters"><input id="search" type="search" placeholder="Search products, applications or brands…" aria-label="Search catalogue"><select id="category"><option value="all">All product categories</option></select><select id="brandFilter"><option value="all">All brands</option></select></div>
+<div id="count" class="count"></div><div id="products" class="products"></div>
+</section>
+<section class="brands" id="brands"><p class="eyebrow">BRAND PORTFOLIO REFERENCE</p><h2>Brands across the ESAB group</h2><p>The names below are brand references associated with the ESAB group. RANA WELD HOUSE is an independent business and is not an authorized ESAB distributor or affiliated with ESAB.</p><div id="brandList" class="brand-grid"></div><a class="textlink" href="https://esab.com/us/nam_en/" target="_blank" rel="noopener">Visit ESAB's official website ↗</a></section>
+<section class="about" id="about"><div><p class="eyebrow">RANA WELD HOUSE</p><h2>Your industrial supply partner</h2><p>We support welding, fabrication, maintenance and industrial procurement requirements with product sourcing and quotation assistance.</p><p class="notice">Brand names are used only to identify product families and compatibility. All trademarks belong to their respective owners. This website is independent and does not represent an official ESAB store.</p></div><div class="about-box"><b>Need help selecting a product?</b><p>Send us the process, material, thickness, duty cycle or model reference and our team can help prepare a quotation.</p><a class="button dark" href="#contact">Contact our team</a></div></section>
+<section class="contact" id="contact"><p class="eyebrow">LET'S TALK</p><h2>Request a Quotation</h2><p>Tell us what you need. Your email app will open with your enquiry prepared.</p>
+<form id="quoteForm"><div class="formgrid"><label>Your name<input required name="name" placeholder="Full name"></label><label>Company<input name="company" placeholder="Company name"></label><label>Email<input required type="email" name="email" placeholder="you@company.com"></label><label>Phone / WhatsApp<input name="phone" placeholder="+966 …"></label></div><label>Products / model numbers<textarea required name="message" rows="4" placeholder="Please include product, brand, quantity and required specifications…"></textarea></label><button class="button" type="submit">Prepare quotation email</button></form>
+<div class="contact-details"><span>Jeddah, Saudi Arabia</span><a href="tel:+966573577270">057 357 7270</a><a href="mailto:hamzafaryad439@gmail.com">hamzafaryad439@gmail.com</a><a href="https://www.linkedin.com/in/hamza-faryad/" target="_blank" rel="noopener">LinkedIn</a></div>
+</section>
+</main>
+<footer>© <span id="year"></span> RANA WELD HOUSE. All rights reserved. <span>Independent welding & industrial supplies business.</span></footer>
+<script src="catalogue.js"></script><script src="script.js"></script>
+</body></html>

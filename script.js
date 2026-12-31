@@ -1,26 +1,8 @@
-const menuButton = document.querySelector(".menu-button");
-const navLinks = document.querySelector(".nav-links");
-
-menuButton?.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(open));
-  document.body.classList.toggle("menu-open", open);
-});
-
-navLinks?.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuButton?.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("menu-open");
-  });
-});
-
-document.querySelector("#year").textContent = new Date().getFullYear();
-
-document.querySelector("#quote-form")?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const status = form.querySelector(".form-status");
-  status.textContent = "Thanks. To receive enquiries, connect this form to your preferred email or inbox.";
-  form.reset();
-});
+const cat=document.getElementById("category"), bf=document.getElementById("brandFilter"), search=document.getElementById("search"), products=document.getElementById("products");
+CATEGORIES.forEach(([n])=>cat.add(new Option(n,n))); [...new Set(ITEMS.map(x=>x[2])).sort().forEach(n=>bf.add(new Option(n,n)))];
+document.getElementById("brandList").innerHTML=BRANDS.map(b=>`<div class="brand-pill">${b}</div>`).join("");
+function render(){const q=search.value.toLowerCase(),c=cat.value,b=bf.value;const list=ITEMS.filter(x=>(c==="all"||x[1]===c)&&(b==="all"||x[2]===b)&&x.join(" ").toLowerCase().includes(q));document.getElementById("count").textContent=`Showing ${list.length} catalogue entries`;products.innerHTML=list.length?list.map(x=>`<article class="product"><span class="tag">${x[1]}</span><h3>${x[0]}</h3><p>${x[3]}</p><div class="meta">Brand family: ${x[2]} · Availability/specifications on request</div><a href="#contact" data-product="${x[0]}">Request a quotation →</a></article>`).join(""):`<div class="empty">No matching catalogue entries. Try another keyword or contact us for sourcing assistance.</div>`;products.querySelectorAll("[data-product]").forEach(a=>a.addEventListener("click",()=>{document.querySelector('[name="message"]').value="Please quote: "+a.dataset.product+"."; }));}
+[search,cat,bf].forEach(el=>el.addEventListener(el===search?"input":"change",render));render();
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("quoteForm").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);const body=`Name: ${d.get("name")}\nCompany: ${d.get("company")}\nEmail: ${d.get("email")}\nPhone: ${d.get("phone")}\n\nEnquiry:\n${d.get("message")}`;location.href="mailto:hamzafaryad439@gmail.com?subject="+encodeURIComponent("RANA WELD HOUSE - Quotation Request")+"&body="+encodeURIComponent(body);});
